@@ -1,0 +1,19 @@
+# Build output
+target/
+build/
+!mvnw
+!mvnw.cmd
+
+# IDE
+.idea/
+*.iml
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
